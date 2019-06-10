@@ -18,6 +18,19 @@ Sq = [w1,w,2,w3,w,4....sn]
 I am concluding, Yq=1 because Xq containing  words w3,w6,w10 which have a high value of P(w3|y=1) ,  P(w6|y=1), P(w10|y=1)
 similarly we can say for negative  where y=0
 
+## Imbalance Data:
+N has n1 and n2 data. if n1>>> n2, data is imbalance. 
+P(y=1|w1,w2,w3,...wn) = P(y=1)P(w1|y=1)P(w2|y=1)P(w3|y=1)...P(wn|y=1) = p(n1)
+P(y=0|w1,w2,w3,...wn) = P(y=0)P(w1|y=0)P(w2|y=0)P(w3|y=0)...P(wn|y=0) = p(n2)
+say p(n1) = 0.9 so p(n2) =0.1
+### Solution:
+(1) Try up-sampling and down-sampling make P of both =0.5 ( I do not like this idea)
+(2)  Modified NB to account for class imbalance. 
+
+
+
+
+
  
 
 
