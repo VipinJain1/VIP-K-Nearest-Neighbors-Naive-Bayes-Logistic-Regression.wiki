@@ -81,6 +81,7 @@ LR can have many planes, we need best Wi, best plane. this is optimization probl
 Wtxi is the distance from Xi to the plane.
 YiWtxi : +ve so plance is correctly classifies. if <0 means incorrectly classifies. 
 
+Outlier can mess up the data.   
 
 
  
