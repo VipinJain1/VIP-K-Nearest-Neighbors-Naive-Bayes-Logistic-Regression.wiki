@@ -68,6 +68,22 @@ knn we need whole data at run time.
 ## Scikit-learn  very good doc. 
 https://scikit-learn.org/stable/modules/naive_bayes.html
 
+### Logistic Regression
+It is a classification technique.  geometric based, NB was probabilistic based. 
+LR can be derived by geometric, probability and loss-function.  but best is geometric. 
+If data is linearly separable in a plane by line. line  is  y =mx+c , in plan = W(transpose)x+b =0
+, x and W are vectors. , b is a scaler, 
+Assumption:- Classes are almost linearly separable.  
+NB has conditional independence. K-NN is neighbor based.  in LR, plane are divided in two parts,  plus or minus points.
+if Wtxi >0 Yi =+1  if   Wtxi <0 Yi =-1 , LR is decision based.
+Optimal W =  argMax(sum (YiWtXi)) 
+LR can have many planes, we need best Wi, best plane. this is optimization problem.
+Wtxi is the distance from Xi to the plane.
+YiWtxi : +ve so plance is correctly classifies. if <0 means incorrectly classifies. 
+
+
+
+ 
 
  
 
