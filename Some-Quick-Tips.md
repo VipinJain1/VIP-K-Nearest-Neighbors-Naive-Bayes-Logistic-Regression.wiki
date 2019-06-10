@@ -65,6 +65,8 @@ Categorical or binary features: works very well.  Real-values features - seldom 
 NB is super interpret able, in medical where to tell doc, super simple to understand. just about continue.  we can easily over fit if we do not do lap-lase smoothing to find right alpha using cross validation.  so we need to use laplase smoothing in every case.  sktlearn takes care if it. 
 knn we need whole data at run time.   
 
+## Scikit-learn  very good doc. 
+https://scikit-learn.org/stable/modules/naive_bayes.html
 
 
  
