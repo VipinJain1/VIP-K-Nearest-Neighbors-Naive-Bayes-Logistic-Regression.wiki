@@ -27,7 +27,24 @@ say p(n1) = 0.9 so p(n2) =0.1
 (1) Try up-sampling and down-sampling make P of both =0.5 ( I do not like this idea)
 (2)  Modified NB to account for class imbalance. 
 
+## Outliers:
+Xq = w1,w2,w3,....w' if w' does not exist , Laplace smoothing can take care of it. 
+w' is  the outlier since I have mot seen it in my training data set. 
+(1) 
+if w8 does not occur many times, we can say it is outlier.
+If word(Wj) say occur fewer than 10 times, just ignore/drop that word. do not keep in your set. this is one way to reduce outlier.
 
+(2) Laplace smoothing can take care of it.. 
+
+## Missing Values:
+(1) If I have text-data, no issue. no case of missing data.
+(2) If I have categorical features, f1 belongs to (a1,a2,a3) categories.  if we have missing values of any categorical feature, we can say it is part of NaN.
+(3) Numerical Features: we can use mean, median, naive bayes etc.
+
+## NB Built Numerical Features:
+
+
+ 
 
 
 
