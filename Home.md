@@ -43,6 +43,29 @@ If word(Wj) say occur fewer than 10 times, just ignore/drop that word. do not ke
 
 ## NB Built Numerical Features:
 
+very powerful way to get PF from Gaussian dist of Bayes data.
+
+## Multi-Class Classification in NB.
+we can do in NB.
+
+## Similarity Matrix and Distance Matrix in NB:
+can be done in K-neighbor.
+NB can not handle it.  we need to compute prob for f1,f2,,,
+NB does no use distances.  it is a probability based method. We need actual feature values.
+
+## Large Dimensions in NB:
+
+Can be used easily.  better use log probability since data is huge because of multiplication. D is large, prod will be super huge. we would not have underflow  or numerical stability issue if we use log. 
+  
+## Good and Bad about NB:
+1. Conditional independence of features , if True NB works very well.  If false, NB  performance degrades.
+2. Even if some features are dep, still NB works well. 
+Text classification Problem:  :Like mail spam email, prod review  - works very well. 
+Categorical or binary features: works very well.  Real-values features - seldom used. we do not use much Gaussian dist, but used power law. 
+NB is super interpret able, in medical where to tell doc, super simple to understand. just about continue.  we can easily over fit if we do not do lap-lase smoothing to find right alpha using cross validation.  so we need to use laplase smoothing in every case.  sktlearn takes care if it. 
+knn we need whole data at run time.   
+
+
 
  
 
